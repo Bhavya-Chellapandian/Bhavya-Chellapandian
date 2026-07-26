@@ -88,7 +88,7 @@ An interactive logistics analytics dashboard designed to analyze **fleet perform
 * Operational KPIs
 * Data-driven logistics insights
 
-🔗 **View Project:** [Add Repository Link]
+🔗 **View Project:** https://github.com/Bhavya-Chellapandian/AI-Powered-Fleet-Performance-Delivery-Efficiency.git
 
 ---
 
