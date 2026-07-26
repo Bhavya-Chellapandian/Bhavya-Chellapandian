@@ -1,7 +1,7 @@
 <div align="center">
  Hi, I'm Bhavya C
 
-### Aspiring Data Analyst | Power BI | Tableau | Looker Studio | SQL | Excel | Python
+### Data Analyst | Power BI | Tableau | Looker Studio | SQL | Excel | Python
 
 <p align="center">
 <a href="https://www.linkedin.com/in/bhavya-chellapandian"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
