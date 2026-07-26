@@ -1,196 +1,257 @@
-<img width="1983" height="793" alt="ChatGPT Image Jul 26, 2026, 11_32_19 AM" src="https://github.com/user-attachments/assets/0f5023f1-d4ec-4519-9893-4903a0376ae5" />
+<div align="center">
+ Hi, I'm Bhavya C
 
-# Hi, I'm Bhavya C
+### Aspiring Data Analyst | Power BI | Tableau | Looker Studio | SQL | Excel | Python
+</div>
 
-### 📊 Aspiring Data Analyst | Power BI | Tableau | Looker Studio | SQL | Excel | Python
 
-> Turning raw data into meaningful insights and interactive dashboards.
+## About Me
 
-I'm a **B.Tech Information Technology graduate (2026)** passionate about **Data Analytics, Business Intelligence, and Data Visualization**. I enjoy exploring data, identifying patterns, creating interactive dashboards, and transforming complex information into clear business insights.
+```yaml
+Name: Bhavya C
+Role: Aspiring Data Analyst
+Education: B.Tech Information Technology | 2026
 
-Currently, I'm strengthening my skills in **SQL, Power BI, Excel, Python, and Looker Studio** while building practical, portfolio-ready analytics projects.
+Interests:
+  - Data Analytics
+  - Business Intelligence
+  - Data Visualization
+  - Dashboard Development
+
+Skills:
+  - Power BI
+  - Tableau
+  - Looker Studio
+  - SQL
+  - Excel
+  - Python
+
+Currently Learning:
+  - Advanced SQL
+  - DAX
+  - Business Analytics
+
+Career Goal:
+  Data Analyst | Business Intelligence Analyst
+
+Focus:
+  Transforming Data → Insights → Decisions
+```
+---
+
+## Tech Stack
+
+<details open>
+<summary><b>Data Analytics & Business Intelligence</b></summary>
+
+<br>
+
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+<img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+
+</details>
+
+<details>
+<summary><b>Programming & Querying</b></summary>
+
+<br>
+
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+
+</details>
+
+<details>
+<summary><b>Data Analysis & Visualization</b></summary>
+
+<br>
+
+<img src="https://img.shields.io/badge/Data%20Cleaning-4B5563?style=for-the-badge" alt="Data Cleaning"/>
+<img src="https://img.shields.io/badge/Data%20Transformation-4B5563?style=for-the-badge" alt="Data Transformation"/>
+<img src="https://img.shields.io/badge/EDA-4B5563?style=for-the-badge" alt="Exploratory Data Analysis"/>
+<img src="https://img.shields.io/badge/KPI%20Analysis-4B5563?style=for-the-badge" alt="KPI Analysis"/>
+<img src="https://img.shields.io/badge/Data%20Visualization-4B5563?style=for-the-badge" alt="Data Visualization"/>
+<img src="https://img.shields.io/badge/Dashboard%20Development-4B5563?style=for-the-badge" alt="Dashboard Development"/>
+
+</details>
+
+<details>
+<summary><b>Tools & Platforms</b></summary>
+
+<br>
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+
+</details>
 
 ---
 
-## 👩‍💻 About Me
+## Core Competencies
 
-🎓 B.Tech IT Graduate | 2026
+<details open>
+<summary><b>Data Analysis</b></summary>
 
-📊 Aspiring Data Analyst passionate about turning data into insights
+<br>
 
-💡 Skilled in Power BI, SQL, Excel, Python & Data Visualization
+<img src="https://img.shields.io/badge/Exploratory%20Data%20Analysis-4B5563?style=for-the-badge" alt="Exploratory Data Analysis"/>
+<img src="https://img.shields.io/badge/Data%20Cleaning-4B5563?style=for-the-badge" alt="Data Cleaning"/>
+<img src="https://img.shields.io/badge/Data%20Transformation-4B5563?style=for-the-badge" alt="Data Transformation"/>
+<img src="https://img.shields.io/badge/Pattern%20Recognition-4B5563?style=for-the-badge" alt="Pattern Recognition"/>
+<img src="https://img.shields.io/badge/Data%20Analysis-4B5563?style=for-the-badge" alt="Data Analysis"/>
 
-📈 Building interactive dashboards and real-world analytics projects
+</details>
 
-🔍 Interested in Business Intelligence, KPIs & Data-Driven Decisions
+<details>
+<summary><b>Data Visualization</b></summary>
 
-🌱 Currently learning Advanced SQL, DAX & Business Analytics
+<br>
 
-🚀 Exploring. Analyzing. Visualizing. Growing.
+<img src="https://img.shields.io/badge/Power%20BI%20Dashboards-4B5563?style=for-the-badge" alt="Power BI Dashboards"/>
+<img src="https://img.shields.io/badge/Tableau%20Dashboards-4B5563?style=for-the-badge" alt="Tableau Dashboards"/>
+<img src="https://img.shields.io/badge/Interactive%20Reports-4B5563?style=for-the-badge" alt="Interactive Reports"/>
+<img src="https://img.shields.io/badge/Excel%20Analytics-4B5563?style=for-the-badge" alt="Excel Analytics"/>
 
-🎯 Goal: Turning **Data → Insights → Decisions**
+</details>
 
+<details>
+<summary><b>Business Intelligence</b></summary>
 
-## 🛠️ Tech Stack
+<br>
 
-### 📊 Data Analytics & BI
+<img src="https://img.shields.io/badge/KPI%20Design-4B5563?style=for-the-badge" alt="KPI Design"/>
+<img src="https://img.shields.io/badge/Performance%20Analysis-4B5563?style=for-the-badge" alt="Performance Analysis"/>
+<img src="https://img.shields.io/badge/Trend%20Analysis-4B5563?style=for-the-badge" alt="Trend Analysis"/>
+<img src="https://img.shields.io/badge/Data--Driven%20Insights-4B5563?style=for-the-badge" alt="Data-Driven Insights"/>
 
-<p>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black"/>
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-</p>
-
-### 🐍 Programming
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
-### 🌐 Web Technologies
-
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
-
-### 🔧 Tools
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+</details>
 
 ---
 
-## 💼 Core Competencies
+## Featured Projects
 
-| 🔍 Data Analysis       | 📊 Visualization       | 💡 Business Insights |
-| ---------------------- | ---------------------- | -------------------- |
-| Data Cleaning          | Interactive Dashboards | KPI Analysis         |
-| Exploratory Analysis   | Power BI Reports       | Trend Analysis       |
-| Data Transformation    | Data Visualization     | Performance Analysis |
-| Pattern Identification | Excel Dashboards       | Actionable Insights  |
+### 01 — Fleet Performance & Delivery Efficiency
 
----
+**Power BI · Logistics Analytics**
 
-## 🚀 Featured Projects
+A business intelligence dashboard focused on understanding fleet performance, delivery efficiency, and operational KPIs.
 
-### 📊 Power BI – Fleet Performance & Delivery Efficiency Dashboard
+**What I explored**
 
-**Tools:** `Power BI` `DAX` `Data Modeling` `Data Visualization`
+Fleet utilization · Delivery performance · Operational KPIs · Logistics trends · Performance monitoring
 
-An interactive logistics analytics dashboard designed to analyze **fleet performance, delivery efficiency, operational KPIs, and logistics trends**.
+**Built with:** `Power BI` `DAX` `Data Modeling`
 
-**Key Focus Areas:**
-
-* Fleet performance analysis
-* Delivery efficiency
-* Operational KPIs
-* Data-driven logistics insights
-
-🔗 **View Project:** https://github.com/Bhavya-Chellapandian/AI-Powered-Fleet-Performance-Delivery-Efficiency.git
+→ [Explore Project](https://github.com/Bhavya-Chellapandian/AI-Powered-Fleet-Performance-Delivery-Efficiency)
 
 ---
 
-### 📈 Power BI – Bank Marketing & Subscription Analysis
+### 02 — Bank Marketing Campaign Performance
 
-**Tools:** `Power BI` `DAX` `Data Visualization`
+**Power BI · Customer & Campaign Analytics**
 
-An interactive dashboard analyzing customer campaign performance and subscription behavior.
+An interactive dashboard designed to understand campaign effectiveness, customer response behavior, and subscription conversion.
 
-**Key Focus Areas:**
+**What I explored**
 
-* Subscription conversion analysis
-* Campaign performance
-* Call duration analysis
-* Customer response patterns
-* KPI-driven business insights
+Campaign performance · Subscription conversion · Call duration · Customer response · KPI analysis
 
-🔗 **View Project:** https://github.com/Bhavya-Chellapandian/Bank-Marketing-Campaign-Performance-Dashboard.git
+**Built with:** `Power BI` `DAX` `Data Visualization`
+
+→ [Explore Project](https://github.com/Bhavya-Chellapandian/Bank-Marketing-Campaign-Performance-Dashboard)
 
 ---
 
-### 🛒 Power BI – Big Mart Sales Analysis
+### 03 — Big Mart Sales Analysis
 
-**Tools:** `Power BI` `DAX` `Data Visualization`
+**Power BI · Retail Analytics**
 
-A retail sales analytics dashboard designed to understand product performance, outlet characteristics, sales trends, and key business drivers.
+A retail analytics dashboard focused on uncovering sales patterns, product performance, outlet performance, and key business drivers.
 
-**Key Focus Areas:**
+**What I explored**
 
-* Total sales analysis
-* Product performance
-* Outlet performance
-* Fat content analysis
-* Item visibility vs sales
+Sales performance · Product analysis · Outlet performance · Fat content · Item visibility · Retail insights
 
-🔗 **View Project:** https://github.com/Bhavya-Chellapandian/Big-Mart-Sales-Analysis-Dashboard.git
+**Built with:** `Power BI` `DAX` `Data Visualization`
+
+→ [Explore Project](https://github.com/Bhavya-Chellapandian/Big-Mart-Sales-Analysis-Dashboard)
 
 ---
 
-## 🌱 Currently Learning
+## Professional Experience
 
-| Skill             | Focus Area                    | Status               |
-| ----------------- | ----------------------------- | -------------------- |
-| 🗃️ SQL           | Queries, Joins, Aggregations  | 🔄 Learning          |
-| 📊 Power BI       | DAX & Advanced Dashboards     | 🔄 Improving         |
-| 📈 Data Analytics | Business Insights & KPIs      | 🔄 Learning          |
-| 🐍 Python         | Data Analysis & Visualization | 🔄 Improving         |
-| 📊 Looker Studio  | Interactive Reporting         | 🔄 Building Projects |
+### Power BI Intern
 
----
+**Sysslan IT Solutions**  
+`2026`
 
-## 🎯 My Career Goal
+Worked on business intelligence and data visualization projects with a focus on developing meaningful dashboards and analytical reports.
 
-I aim to become a **Data Analyst / Business Intelligence Analyst** who can bridge the gap between **data and business decisions** by transforming raw datasets into meaningful insights, interactive dashboards, and actionable recommendations.
+**Responsibilities**
 
-> **"Good analysis doesn't just explain what happened — it helps us understand what to do next."**
+- Developed interactive Power BI dashboards
+- Created KPI-focused business reports
+- Worked with data visualization and reporting
+- Applied DAX for analytical calculations
+- Transformed data into meaningful visual insights
+- Supported business-focused performance analysis
 
----
+**Skills Applied**
 
-## 📚 Education & Experience
-
-🎓 **B.Tech – Information Technology**
-SRM Valliammai Engineering College | 2026
-
-💼 **Power BI Intern**
-Sysslan IT Solutions | 2026
-
-📊 **AI-Driven Data Analytics Program**
-Entri Elevate | 2026
+`Power BI` `DAX` `Data Visualization` `KPI Analysis` `Business Intelligence`
 
 ---
 
-## 🏆 Achievements
+## Achievements
 
-🥇 **1st Prize** – Mini Project Expo
-🥉 **3rd Prize** – Paper Presentation on *Adaptive Theme Changing UI Technology*
+* First Prize — Mini Project Expo
+* Third Prize — Paper Presentation on *Adaptive Theme Changing UI Technology*
 
 ---
 
-## 🤝 Let's Connect
+## Currently Learning
+
+I'm continuously expanding my data analytics toolkit and focusing on skills that help me move from **data to actionable business insights**.
+
+### Advanced SQL
+`Joins` `CTEs` `Window Functions` `Subqueries`
+
+### Power BI
+`DAX` `Data Modeling` `Advanced Dashboards` `KPI Analysis`
+
+### Tableau
+`Data Visualization` `Dashboard Development` `Data Storytelling`
+
+### Python
+`Pandas` `Data Analysis` `Exploratory Data Analysis` `Visualization`
+
+### Business Analytics
+`KPI Development` `Trend Analysis` `Performance Analysis` `Actionable Insights`
+
+> **Learning → Building → Analyzing → Improving**
+---
+
+## Let's Connect
+
+I'm actively building my career in **Data Analytics and Business Intelligence** and open to opportunities where I can turn data into meaningful business insights.
 
 <p align="left">
+
 <a href="https://www.linkedin.com/in/bhavya-chellapandian">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="https://github.com/Bhavya-Chellapandian">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://portfolio-from-resume-mocha.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Portfolio-Visit-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
+
 </p>
 
----
 
-### 💬 Open to
-
-**Data Analyst | BI Analyst | Power BI Developer | Data Visualization Opportunities**
-
-⭐ If you find my projects useful, feel free to explore my repositories and connect with me!
-
+> **Turning data into insights, and insights into decisions.**
