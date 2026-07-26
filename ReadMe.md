@@ -1,3 +1,5 @@
+<img width="1983" height="793" alt="ChatGPT Image Jul 26, 2026, 11_32_19 AM" src="https://github.com/user-attachments/assets/0f5023f1-d4ec-4519-9893-4903a0376ae5" />
+
 # Hi, I'm Bhavya C
 
 ### 📊 Aspiring Data Analyst | Power BI | Tableau | Looker Studio | SQL | Excel | Python
