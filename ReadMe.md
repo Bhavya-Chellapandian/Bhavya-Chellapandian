@@ -2,6 +2,15 @@
  Hi, I'm Bhavya C
 
 ### Aspiring Data Analyst | Power BI | Tableau | Looker Studio | SQL | Excel | Python
+
+<p align="center">
+<a href="https://www.linkedin.com/in/bhavya-chellapandian"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+&nbsp;&nbsp;
+<a href="https://github.com/Bhavya-Chellapandian"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+&nbsp;&nbsp;
+<a href="https://portfolio-from-resume-mocha.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+</p>
+
 </div>
 
 
@@ -91,116 +100,80 @@ Focus:
 
 ## Core Competencies
 
-<details open>
-<summary><b>Data Analysis</b></summary>
+### Data Analysis
 
-<br>
+<img src="https://img.shields.io/badge/Exploratory%20Data%20Analysis-2563EB?style=flat-square" /> <img src="https://img.shields.io/badge/Data%20Cleaning-2563EB?style=flat-square" /> <img src="https://img.shields.io/badge/Data%20Transformation-2563EB?style=flat-square" /> <img src="https://img.shields.io/badge/Pattern%20Recognition-2563EB?style=flat-square" /> <img src="https://img.shields.io/badge/Data%20Analysis-2563EB?style=flat-square" />
 
-<img src="https://img.shields.io/badge/Exploratory%20Data%20Analysis-4B5563?style=for-the-badge" alt="Exploratory Data Analysis"/>
-<img src="https://img.shields.io/badge/Data%20Cleaning-4B5563?style=for-the-badge" alt="Data Cleaning"/>
-<img src="https://img.shields.io/badge/Data%20Transformation-4B5563?style=for-the-badge" alt="Data Transformation"/>
-<img src="https://img.shields.io/badge/Pattern%20Recognition-4B5563?style=for-the-badge" alt="Pattern Recognition"/>
-<img src="https://img.shields.io/badge/Data%20Analysis-4B5563?style=for-the-badge" alt="Data Analysis"/>
+### Data Visualization
 
-</details>
+<img src="https://img.shields.io/badge/Power%20BI%20Dashboards-F59E0B?style=flat-square" /> <img src="https://img.shields.io/badge/Tableau%20Dashboards-F59E0B?style=flat-square" /> <img src="https://img.shields.io/badge/Interactive%20Reports-F59E0B?style=flat-square" /> <img src="https://img.shields.io/badge/Excel%20Analytics-F59E0B?style=flat-square" />
 
-<details>
-<summary><b>Data Visualization</b></summary>
+### Business Intelligence
 
-<br>
-
-<img src="https://img.shields.io/badge/Power%20BI%20Dashboards-4B5563?style=for-the-badge" alt="Power BI Dashboards"/>
-<img src="https://img.shields.io/badge/Tableau%20Dashboards-4B5563?style=for-the-badge" alt="Tableau Dashboards"/>
-<img src="https://img.shields.io/badge/Interactive%20Reports-4B5563?style=for-the-badge" alt="Interactive Reports"/>
-<img src="https://img.shields.io/badge/Excel%20Analytics-4B5563?style=for-the-badge" alt="Excel Analytics"/>
-
-</details>
-
-<details>
-<summary><b>Business Intelligence</b></summary>
-
-<br>
-
-<img src="https://img.shields.io/badge/KPI%20Design-4B5563?style=for-the-badge" alt="KPI Design"/>
-<img src="https://img.shields.io/badge/Performance%20Analysis-4B5563?style=for-the-badge" alt="Performance Analysis"/>
-<img src="https://img.shields.io/badge/Trend%20Analysis-4B5563?style=for-the-badge" alt="Trend Analysis"/>
-<img src="https://img.shields.io/badge/Data--Driven%20Insights-4B5563?style=for-the-badge" alt="Data-Driven Insights"/>
-
-</details>
+<img src="https://img.shields.io/badge/KPI%20Design-059669?style=flat-square" /> <img src="https://img.shields.io/badge/Performance%20Analysis-059669?style=flat-square" /> <img src="https://img.shields.io/badge/Trend%20Analysis-059669?style=flat-square" /> <img src="https://img.shields.io/badge/Data--Driven%20Insights-059669?style=flat-square" />
 
 ---
 
 ## Featured Projects
 
-### 01 — Fleet Performance & Delivery Efficiency
+### 01 — Fleet Performance & Delivery Efficiency Dashboard
 
-**Power BI · Logistics Analytics**
+A Power BI dashboard analyzing fleet performance, delivery efficiency, and operational KPIs.
 
-A business intelligence dashboard focused on understanding fleet performance, delivery efficiency, and operational KPIs.
+**Built with:**  
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" /> <img src="https://img.shields.io/badge/DAX-512BD4?style=flat-square" /> <img src="https://img.shields.io/badge/Data%20Modeling-0078D4?style=flat-square" /> <img src="https://img.shields.io/badge/Logistics%20Analytics-00A86B?style=flat-square" />
 
-**What I explored**
-
-Fleet utilization · Delivery performance · Operational KPIs · Logistics trends · Performance monitoring
-
-**Built with:** `Power BI` `DAX` `Data Modeling`
-
-→ [Explore Project](https://github.com/Bhavya-Chellapandian/AI-Powered-Fleet-Performance-Delivery-Efficiency)
+<a href="https://github.com/Bhavya-Chellapandian/AI-Powered-Fleet-Performance-Delivery-Efficiency">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
-### 02 — Bank Marketing Campaign Performance
+### 02 — Bank Marketing Campaign Performance Dashboard
 
-**Power BI · Customer & Campaign Analytics**
+A Power BI dashboard analyzing campaign effectiveness, customer responses, and subscription conversion.
 
-An interactive dashboard designed to understand campaign effectiveness, customer response behavior, and subscription conversion.
+**Built with:**  
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" /> <img src="https://img.shields.io/badge/DAX-512BD4?style=flat-square" /> <img src="https://img.shields.io/badge/Campaign%20Analytics-00A86B?style=flat-square" /> <img src="https://img.shields.io/badge/Customer%20Insights-0078D4?style=flat-square" />
 
-**What I explored**
-
-Campaign performance · Subscription conversion · Call duration · Customer response · KPI analysis
-
-**Built with:** `Power BI` `DAX` `Data Visualization`
-
-→ [Explore Project](https://github.com/Bhavya-Chellapandian/Bank-Marketing-Campaign-Performance-Dashboard)
+<a href="https://github.com/Bhavya-Chellapandian/Bank-Marketing-Campaign-Performance-Dashboard">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
-### 03 — Big Mart Sales Analysis
+### 03 — Big Mart Sales Analysis Dashboard
 
-**Power BI · Retail Analytics**
+A Power BI dashboard exploring retail sales performance, product trends, outlet performance, and key business drivers.
 
-A retail analytics dashboard focused on uncovering sales patterns, product performance, outlet performance, and key business drivers.
+**Built with:**  
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" /> <img src="https://img.shields.io/badge/DAX-512BD4?style=flat-square" /> <img src="https://img.shields.io/badge/Retail%20Analytics-FF6B35?style=flat-square" /> <img src="https://img.shields.io/badge/Sales%20Analysis-00A86B?style=flat-square" />
 
-**What I explored**
-
-Sales performance · Product analysis · Outlet performance · Fat content · Item visibility · Retail insights
-
-**Built with:** `Power BI` `DAX` `Data Visualization`
-
-→ [Explore Project](https://github.com/Bhavya-Chellapandian/Big-Mart-Sales-Analysis-Dashboard)
+<a href="https://github.com/Bhavya-Chellapandian/Big-Mart-Sales-Analysis-Dashboard">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
 ## Professional Experience
 
 ### Power BI Intern
+**Sysslan IT Solutions · 2026**
 
-**Sysslan IT Solutions**  
-`2026`
+> Contributed to the development of interactive dashboards and business-focused analytical reports, transforming data into clear visual insights for performance analysis and decision-making.
 
-Worked on business intelligence and data visualization projects with a focus on developing meaningful dashboards and analytical reports.
+**Key Contributions**
 
-**Responsibilities**
+→ Developed interactive Power BI dashboards  
+→ Created KPI-focused analytical reports  
+→ Applied DAX for business calculations and insights  
+→ Worked with data visualization and reporting  
+→ Transformed raw data into meaningful visual insights  
+→ Supported performance analysis through data-driven reporting  
 
-- Developed interactive Power BI dashboards
-- Created KPI-focused business reports
-- Worked with data visualization and reporting
-- Applied DAX for analytical calculations
-- Transformed data into meaningful visual insights
-- Supported business-focused performance analysis
+**Core Skills**
 
-**Skills Applied**
-
-`Power BI` `DAX` `Data Visualization` `KPI Analysis` `Business Intelligence`
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" /> <img src="https://img.shields.io/badge/DAX-512BD4?style=flat-square" /> <img src="https://img.shields.io/badge/Data%20Visualization-2563EB?style=flat-square" /> <img src="https://img.shields.io/badge/KPI%20Analysis-059669?style=flat-square" /> <img src="https://img.shields.io/badge/Business%20Intelligence-0F766E?style=flat-square" />
 
 ---
 
