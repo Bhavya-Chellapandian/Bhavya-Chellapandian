@@ -106,7 +106,7 @@ An interactive dashboard analyzing customer campaign performance and subscriptio
 * Customer response patterns
 * KPI-driven business insights
 
-🔗 **View Project:** [Add Repository Link]
+🔗 **View Project:** https://github.com/Bhavya-Chellapandian/Bank-Marketing-Campaign-Performance-Dashboard.git
 
 ---
 
@@ -124,7 +124,7 @@ A retail sales analytics dashboard designed to understand product performance, o
 * Fat content analysis
 * Item visibility vs sales
 
-🔗 **View Project:** [Add Repository Link]
+🔗 **View Project:** https://github.com/Bhavya-Chellapandian/Big-Mart-Sales-Analysis-Dashboard.git
 
 ---
 
@@ -179,7 +179,7 @@ Entri Elevate | 2026
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://bhavya-chellapandian.github.io/portfolio-sample-website/index.html">
+<a href="https://portfolio-from-resume-mocha.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 </p>
