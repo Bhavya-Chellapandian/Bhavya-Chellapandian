@@ -18,7 +18,7 @@
 
 ```yaml
 Name: Bhavya C
-Role: Aspiring Data Analyst
+Role: Data Analyst
 Education: B.Tech Information Technology | 2026
 
 Interests:
